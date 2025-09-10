@@ -1,12 +1,90 @@
-# React + Vite
+# 💼 Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal **portfolio website** built with **React + Vite** to showcase my frontend projects, skills, and resume.  
+It features a clean, responsive design with both **Light Mode** and **Dark Mode** support.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🌗 Light / Dark theme toggle
+- 🖥️ Responsive design (desktop & mobile)
+- 📂 Projects showcase (To-Do App, Weather App, and more)
+- 📑 Resume download button (PDF)
+- 🔗 Quick links to GitHub, LinkedIn, and email
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshots
+
+### Light Mode
+
+![Light Mode](./screenshots/light-mode.png)
+
+### Dark Mode
+
+![Dark Mode](./screenshots/dark-mode.png)
+
+---
+
+## 🧰 Tech Stack
+
+- React (with Hooks)
+- Vite
+- CSS (custom)
+- Git & GitHub
+- Netlify (for deployment)
+
+---
+
+## ▶️ Run Locally
+
+Clone the repo and run locally:
+
+    git clone https://github.com/danish-hussain-dev/portfolio-website.git
+    cd portfolio-website
+    npm install
+    npm run dev
+
+---
+
+## 🌐 Live Demo
+
+---
+
+## 📁 Project Structure
+
+    src/
+      assets/
+        Danish-Hussain-Resume.pdf   # resume for download
+      components/
+      pages/
+      styles/
+    screenshots/
+      light-mode.png
+      dark-mode.png
+    index.html
+    package.json
+
+---
+
+## 📄 Resume
+
+A downloadable resume (PDF) is available on the website via a "Download Resume" button.  
+Implementation (inside your React component):
+
+    import cv from './assets/Danish-Hussain-Resume.pdf';
+
+    <a href={cv} download>
+      <button className="hover">Resume</button>
+    </a>
+
+---
+
+## 📬 Contact
+
+- GitHub: https://github.com/danish-hussain-dev
+- LinkedIn: https://www.linkedin.com/in/danish-hussain-385b75209/
+- Email: danishhusain969@gmail.com
+
+---
