@@ -50,7 +50,7 @@ Clone the repo and run locally:
 
 ## 🌐 Live Demo
 
----
+--- https://danish-portfolio-website.netlify.app/
 
 ## 📁 Project Structure
 
